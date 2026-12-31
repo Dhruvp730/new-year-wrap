@@ -236,7 +236,7 @@ If I could go back to one day from the start, it would easily be this one.`,
     song: {
       title: 'Bairan',
       artist: 'Banjare',
-      audioFile: null, // Drop a local file at public/assets/bairan.mp3 and set '/assets/bairan.mp3'
+      audioFile: '/assets/bairan.mp3',
       note: 'Whenever this plays, I think of you.',
       spotifyUrl: 'https://open.spotify.com/search/Bairan%20Banjare',
       youtubeUrl: 'https://www.youtube.com/results?search_query=Bairan+Banjare',
