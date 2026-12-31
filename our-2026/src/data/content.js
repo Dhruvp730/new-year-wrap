@@ -271,8 +271,8 @@ items: [
     favouritePhoto: '/assets/December-1.jpeg',
     firstDatePhoto: '/assets/first-date.jpeg',
     stats: [
-      { label: 'Photos together', value: '12', detail: 'From our first date to December' },
-      { label: 'Video calls', value: '4', detail: 'Feb, Mar, and Jun' },
+      { label: 'Photos together', value: 'Thousands', detail: 'From our first date to December' },
+      { label: 'Calls', value: 'Uncountable', detail: 'Feb, Mar, and Jun' },
       { label: 'Best month', value: 'Dec', detail: 'Our trip together' },
       { label: 'Our song', value: 'Bairan', detail: 'By Banjare' },
     ],
