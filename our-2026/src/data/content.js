@@ -272,9 +272,8 @@ items: [
     firstDatePhoto: '/assets/first-date.jpeg',
     stats: [
       { label: 'Photos together', value: 'Thousands', detail: 'From our first date to December' },
-      { label: 'Calls', value: 'Uncountable', detail: 'Feb, Mar, and Jun' },
-      { label: 'Best month', value: 'Dec', detail: 'Our trip together' },
-      { label: 'Our song', value: 'Bairan', detail: 'By Banjare' },
+      { label: 'Calls', value: 'Uncountable', detail: 'Every day' },
+      { label: 'Best month', value: 'Every one', detail: 'Because of you' },
     ],
     collagePhotos: [
       { src: '/assets/first-date.jpeg', label: 'First Date', type: 'photo' },
