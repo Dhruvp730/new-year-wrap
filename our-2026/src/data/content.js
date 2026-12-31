@@ -246,16 +246,23 @@ If I could go back to one day from the start, it would easily be this one.`,
   littleThings: {
     title: 'Things I like about you',
     subtitle: 'Tap a card to open it.',
-    items: [
-      'You make even normal conversations fun.',
-      'Our dumb jokes that nobody else gets.',
-      'Being able to tell you every small thing that happens in my day.',
-      'How you stayed around even when we couldn’t meet.',
-      'Your real laugh.',
-      'You’re still my favourite text to see.',
-      'The way you say “Beboo”.',
-      'Even on bad days, I just want to talk to you.',
-    ],
+items: [
+  'I love how even an ordinary day becomes something worth remembering when I get to share it with you.',
+
+  'You have a place in my everyday life that nobody else could ever fill. You are the person I want to tell everything to, big or small.',
+
+  'I hope you never doubt how much your happiness means to me. Seeing you happy is something I will never get tired of.',
+
+  'Even when we cannot be in the same place, you somehow remain such a big part of my everyday life. Distance never makes you any less special.',
+
+  'I wish I could pause some of our simplest moments and keep them forever. Someday, I know those ordinary days will become our favourite memories.',
+
+  'I love having someone whose messages can make me smile without even knowing what the rest of my day has been like.',
+
+  'I want to be there for your dreams, your achievements, your little celebrations and all the moments when you need someone beside you.',
+
+  'More than anything, I want us to keep growing together, understanding each other better and making a life full of moments we will always be grateful for.'
+],
   },
 
   wrapped: {
